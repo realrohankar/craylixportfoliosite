@@ -3,6 +3,7 @@
 // An empty src shows a color block.
 // Blocks you can add in any section, in any order:
 //   {text:'...'}  {h3:'...'}  {src:'', caption:'...', color:'#ccc'}  {quote:'...', by:'...'}
+//test
 
 const img = (caption, color) => ({src:'', caption, color});
 

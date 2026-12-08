@@ -13,7 +13,7 @@ const template = () => [
   {name:'Problem', title:'The problem to solve', blocks:[
     {text:'Explain what was not working.'}, img('Before: the main pain points','#cfd6e4')]},
   {name:'Research', title:'What I looked into', blocks:[
-    {text:'References, interviews, playtests.'}, img('Research board','#f2d675'),
+    {text:'References, playtests.'}, img('Research board','#f2d675'),
     {h3:'What we learned'}, {text:'Your key findings.'},
     {quote:'A useful piece of feedback goes here.', by:'Name, role'}]},
   {name:'Ideation', title:'Exploring directions', blocks:[
@@ -33,8 +33,8 @@ const make = (title, client, year, color) => ({
 });
 
 const PROJECTS = [
-  make('Making financial data easier to understand','Aviera','2026','#a8c8e8'),
-  make('Creating a music discovery app','Lumix','2025','#ff9ac4'),
-  make('Designing a portfolio','Personal project','2025','#ff8f6b'),
-  make('Expanding Aviera for finance teams','Aviera','2024','#b9d0ee')
+  make('Environment project 1','Roblox','2026','#a8c8e8'),
+  make('Environment project 2','UEFN','2026','#ff9ac4'),
+  make('Environment project 3','Roblox','2026','#ff8f6b'),
+  make('Environment project 4','UEFN','2026','#b9d0ee')
 ];
